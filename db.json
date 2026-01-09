@@ -1,0 +1,61 @@
+{
+  "backlog": [
+    {
+      "id": 1,
+      "title": "Estudar React",
+      "description": "Eu preciso estudar react para meu desenvolvimento pessoal",
+      "state": "backlog",
+      "create_at": "2025-12-25T10:30:00",
+      "update_at": "2025-12-25T10:30:00",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Criar API Flask",
+      "description": "Eu preciso desenolver a api kanban em flask com python",
+      "state": "do",
+      "create_at": "2025-12-25T10:30:00",
+      "update_at": "2025-12-25T10:30:00",
+      "completed": false
+    }
+  ],
+  "do": [
+    {
+      "id": 1,
+      "title": "do",
+      "description": "Edo desc",
+      "state": "backlog",
+      "create_at": "2025-12-25T10:30:00",
+      "update_at": "2025-12-25T10:30:00",
+      "completed": false
+    }
+  ],
+  "progress": [
+    {
+      "id": 1,
+      "title": "progress",
+      "description": "progress desc",
+      "state": "backlog",
+      "create_at": "2025-12-25T10:30:00",
+      "update_at": "2025-12-25T10:30:00",
+      "completed": false
+    }
+  ],
+  "done": [
+    {
+      "id": 1,
+      "title": "Done",
+      "description": "Done desc",
+      "state": "backlog",
+      "create_at": "2025-12-25T10:30:00",
+      "update_at": "2025-12-25T10:30:00",
+      "completed": false
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Erik"
+    }
+  ]
+}
